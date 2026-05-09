@@ -1,0 +1,23 @@
+إعداد Firebase لتطبيق Qasati
+============================
+
+هذه النسخة فيها طبقة Firebase جاهزة:
+- تسجيل دخول برقم الهاتف + OTP
+- حفظ حساب ولي الأمر
+- حفظ بيانات الأطفال والخطط والمعاملات في Firestore
+- ملف Storage جاهز لاحقاً لرفع المستمسكات
+- وضع تجريبي يعمل قبل إدخال مفاتيح Firebase برمز OTP: 123456
+
+المطلوب لتفعيل OTP الحقيقي:
+1) افتح Firebase Console وأنشئ مشروع باسم Qasati.
+2) من Authentication > Sign-in method فعّل Phone.
+3) من Project settings > General أضف Web App وخذ firebaseConfig.
+4) افتح الملف:
+   app/src/main/assets/firebase-config.js
+5) استبدل القيم PUT_... بقيم مشروعك.
+6) من Firestore Database أنشئ قاعدة بيانات.
+7) من Storage فعّل التخزين لاحقاً للمستمسكات.
+8) ارفع المشروع إلى GitHub وشغل Android CI كما فعلنا سابقاً.
+
+ملاحظة مهمة:
+لأن التطبيق الحالي WebView، قد يحتاج OTP الحقيقي إعدادات reCAPTCHA / Authorized domains. إذا أردنا نسخة Production نهائية 100% للأندرويد، الأفضل بعد هذه المرحلة تحويل تسجيل OTP إلى Native Android أو React Native Firebase.

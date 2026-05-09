@@ -11,8 +11,37 @@
 :root{--navy:#07154d;--navy2:#0d1e68;--card:#172c83;--card2:#213a9b;--gold:#f1d57a;--gold2:#c8a94c;--muted:#aeb8e8;--white:#fff;--green:#6ee7b7;--red:#ff9b7a;--border:rgba(241,213,122,.25);--glass:rgba(255,255,255,.06)}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent} body{font-family:Tajawal,system-ui;background:radial-gradient(circle at top left,#1b318e 0%,#07154d 38%,#040d35 100%);color:#fff;min-height:100vh;overflow-x:hidden}.app{max-width:480px;margin:0 auto;min-height:100vh;padding-bottom:104px;position:relative;background:radial-gradient(circle at 5% 2%,rgba(255,255,255,.08),transparent 20%),linear-gradient(180deg,#0e216a 0%,#07154d 48%,#050d35 100%)}
 .status-space{height:12px}.header{padding:28px 24px 32px;border-bottom-left-radius:34px;border-bottom-right-radius:34px;background:linear-gradient(145deg,#0f2475,#0a1853);box-shadow:0 20px 35px rgba(0,0,0,.28);position:relative;overflow:hidden}.header:before{content:"";position:absolute;width:190px;height:190px;border-radius:50%;background:rgba(255,255,255,.05);top:-80px;left:-70px}.header:after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;background:rgba(241,213,122,.05);bottom:-70px;right:20px}.top{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:1}.brand{display:flex;align-items:center;gap:12px}.logo{width:62px;height:62px;border-radius:22px;border:1px solid var(--border);object-fit:cover;box-shadow:0 8px 18px rgba(0,0,0,.22)}.brand h1{font-size:32px;color:var(--gold);letter-spacing:.5px}.brand p{font-size:12px;color:var(--muted);margin-top:2px}.hello{position:relative;z-index:1;margin-top:24px;color:#d8defc;font-size:18px}.name{position:relative;z-index:1;margin-top:6px;font-size:32px;font-weight:900}.balance{position:relative;z-index:1;margin-top:28px;padding:22px;border:1px solid rgba(255,255,255,.16);background:linear-gradient(135deg,rgba(255,255,255,.08),rgba(255,255,255,.03));border-radius:24px}.balance .label{font-size:18px;color:var(--muted)}.balance .amount{margin-top:8px;font-size:34px;font-weight:900;color:var(--gold)}.balance .sub{font-size:13px;color:#cbd3ff;margin-top:12px}.content{padding:24px 18px}.section-title{font-size:24px;font-weight:900;margin:16px 4px 18px;display:flex;gap:8px;align-items:center}.section-title:after{content:"";width:5px;height:22px;border-radius:3px;background:var(--gold)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.child-card,.action-card,.tx,.form-card,.plan-card,.doc-card{background:linear-gradient(145deg,rgba(38,65,170,.92),rgba(16,31,101,.92));border:1px solid rgba(255,255,255,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 14px 26px rgba(0,0,0,.18);border-radius:24px}.child-card{min-height:205px;padding:20px;text-align:center}.avatar{width:70px;height:70px;border-radius:50%;border:3px solid var(--gold2);margin:0 auto 16px;display:flex;align-items:center;justify-content:center;background:rgba(241,213,122,.12);font-size:28px;font-weight:900;color:var(--gold)}.child-name{font-size:20px;font-weight:800}.child-meta{margin-top:10px;color:var(--muted);font-size:14px}.child-money{font-size:18px;font-weight:900;margin-top:14px}.progress{height:8px;background:rgba(255,255,255,.12);border-radius:20px;margin-top:12px;overflow:hidden}.fill{height:100%;width:0;background:linear-gradient(90deg,#7187ff,var(--gold));border-radius:20px}.pill{display:inline-block;margin-top:12px;background:rgba(241,213,122,.17);border:1px solid rgba(241,213,122,.22);color:#ffe7a1;border-radius:20px;padding:7px 14px;font-size:13px}.add-card{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;min-height:205px}.plus{font-size:54px;color:var(--gold);line-height:1}.action-card{height:124px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;font-size:18px;font-weight:800}.icon{font-size:30px;color:var(--gold)}.tx{padding:17px 18px;margin-bottom:14px;display:flex;align-items:center;justify-content:space-between}.tx strong{font-size:17px}.tx span{display:block;color:var(--muted);font-size:13px;margin-top:5px}.green{color:var(--green)!important}.red{color:var(--red)!important}.nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);max-width:480px;width:100%;height:92px;background:rgba(7,21,77,.96);border-top:1px solid rgba(241,213,122,.55);display:grid;grid-template-columns:repeat(5,1fr);z-index:20;box-shadow:0 -14px 28px rgba(0,0,0,.3)}.nav button{background:none;border:0;color:#aeb8e8;font-family:Tajawal;font-size:12px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px}.nav .ico{font-size:21px}.nav button.active{color:var(--gold)}.nav .pay{transform:translateY(-16px);background:linear-gradient(160deg,#ffe89b,#c9a64a);color:#061244;border-radius:18px;margin:0 5px;height:78px;box-shadow:0 12px 20px rgba(0,0,0,.25);font-weight:900}.screen{display:none}.screen.active{display:block}.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:50;align-items:flex-end}.modal.show{display:flex}.sheet{width:100%;max-width:480px;margin:0 auto;background:linear-gradient(180deg,#122979,#07154d);border:1px solid rgba(255,255,255,.15);border-top-left-radius:28px;border-top-right-radius:28px;padding:24px;max-height:90vh;overflow:auto}.sheet h2{font-size:26px;color:var(--gold);margin-bottom:16px}.field,label{display:block}.field{width:100%;margin:10px 0 14px;padding:15px;border-radius:16px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.08);color:white;font-family:Tajawal;font-size:16px;outline:none}.field::placeholder{color:#9aa7df}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.btn{border:0;border-radius:16px;padding:15px 18px;font-family:Tajawal;font-weight:900;font-size:16px}.btn.gold{background:linear-gradient(160deg,#ffe89b,#c9a64a);color:#07154d}.btn.ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.14)}.plans{display:grid;gap:12px}.plan-card{padding:18px}.plan-card.active{outline:2px solid var(--gold)}.plan-card h3{font-size:20px;color:var(--gold)}.plan-card p{color:var(--muted);margin-top:7px}.form-card{padding:18px;margin-bottom:14px}.doc-card{padding:16px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between}.badge{font-size:12px;border:1px solid rgba(241,213,122,.4);color:var(--gold);border-radius:14px;padding:5px 10px}.report-card{padding:18px;margin-bottom:16px}.big-num{font-size:30px;color:var(--gold);font-weight:900}.bar-row{display:flex;align-items:end;gap:8px;height:120px;margin-top:14px}.bar{flex:1;border-radius:10px 10px 0 0;background:linear-gradient(180deg,var(--gold),#3655cf)}.drawer{display:none;position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.6)}.drawer.show{display:block}.drawer-panel{width:82%;max-width:360px;height:100%;background:#07154d;border-left:1px solid var(--border);padding:24px}.menu-btn{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);color:white;border-radius:14px;width:46px;height:46px;font-size:24px}.menu-item{padding:16px;border-bottom:1px solid rgba(255,255,255,.08);color:#d9defb}.toast{position:fixed;left:20px;right:20px;bottom:112px;background:#0b1d64;border:1px solid var(--gold);color:#fff;padding:14px;border-radius:16px;text-align:center;z-index:100;display:none}.toast.show{display:block;animation:fade .3s}.fade{animation:fade .25s}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.small{font-size:13px;color:var(--muted)}
+
+.auth-screen{min-height:100vh;max-width:480px;margin:0 auto;padding:32px 22px;background:radial-gradient(circle at 10% 5%,rgba(255,255,255,.1),transparent 24%),linear-gradient(180deg,#0e216a,#07154d 55%,#040d35);display:flex;flex-direction:column;justify-content:center;color:white}.auth-card{background:linear-gradient(145deg,rgba(38,65,170,.92),rgba(16,31,101,.92));border:1px solid rgba(241,213,122,.28);border-radius:28px;padding:24px;box-shadow:0 20px 36px rgba(0,0,0,.28)}.auth-logo{width:86px;height:86px;border-radius:28px;display:block;margin:0 auto 16px;border:1px solid rgba(241,213,122,.35);box-shadow:0 10px 24px rgba(0,0,0,.25)}.auth-title{text-align:center;font-size:36px;font-weight:900;color:var(--gold);margin-bottom:4px}.auth-sub{text-align:center;color:var(--muted);font-size:15px;margin-bottom:22px}.auth-help{font-size:13px;color:#bfc7f3;line-height:1.8;margin-top:12px}.auth-step{display:none}.auth-step.active{display:block}.app.locked{display:none}.firebase-status{margin-top:12px;font-size:12px;text-align:center;color:#ffe7a1}.tiny-link{color:var(--gold);text-decoration:underline;cursor:pointer}.profile-row{display:flex;gap:10px}.profile-row .field{margin-top:4px}.danger{background:rgba(255,155,122,.12)!important;color:#ffc0ae!important;border:1px solid rgba(255,155,122,.3)!important}
 </style></head><body>
-<div class="app">
+<section class="auth-screen" id="authScreen">
+  <div class="auth-card">
+    <img class="auth-logo" src="logo.png" alt="Qasati">
+    <div class="auth-title">Qasati</div>
+    <div class="auth-sub">تسجيل الدخول برقم الهاتف فقط</div>
+
+    <div id="phoneStep" class="auth-step active">
+      <input id="authPhone" class="field" dir="ltr" placeholder="+9647XXXXXXXXX" inputmode="tel">
+      <button class="btn gold" onclick="sendOtp()">إرسال رمز OTP</button>
+      <p class="auth-help">هذه النسخة جاهزة للربط مع Firebase. إذا لم تضف مفاتيح Firebase بعد، سيعمل وضع التجربة برمز: <b>123456</b>.</p>
+      <div id="recaptcha-container"></div>
+    </div>
+
+    <div id="otpStep" class="auth-step">
+      <input id="authOtp" class="field" dir="ltr" placeholder="رمز OTP" inputmode="numeric">
+      <button class="btn gold" onclick="verifyOtp()">تحقق ودخول</button>
+      <button class="btn ghost" style="margin-top:10px;width:100%" onclick="backToPhone()">تغيير رقم الهاتف</button>
+    </div>
+
+    <div id="profileStep" class="auth-step">
+      <input id="profileNameInput" class="field" placeholder="اسم ولي الأمر الكامل">
+      <div class="profile-row"><input id="profileCityInput" class="field" placeholder="المدينة"><input id="profileEmailInput" class="field" placeholder="البريد اختياري"></div>
+      <button class="btn gold" onclick="saveParentProfile()">حفظ وبدء الاستخدام</button>
+    </div>
+    <div class="firebase-status" id="firebaseStatus">جار فحص Firebase...</div>
+  </div>
+</section>
+<div class="app locked" id="mainApp">
  <div class="header"><div class="status-space"></div><div class="top"><button class="menu-btn" onclick="toggleDrawer()">☰</button><div class="brand"><img class="logo" src="logo.png"><div><h1>Qasati</h1><p>ادخار ذكي لمستقبل الأطفال</p></div></div></div><div class="hello">أهلاً بك،</div><div class="name" id="parentName">أحمد الكناني</div><div class="balance"><div class="label">إجمالي مدخرات الأطفال</div><div class="amount" id="totalSavings">0 IQD</div><div class="sub" id="nextPay">الدفعة القادمة: 1 من الشهر القادم</div></div></div>
  <main class="content">
   <section id="home" class="screen active"><h2 class="section-title">الأطفال</h2><div class="grid" id="childrenGrid"></div><h2 class="section-title">إجراءات سريعة</h2><div class="grid"><button class="action-card" onclick="openDeposit()"><div class="icon">↑</div>إيداع تجريبي</button><button class="action-card" onclick="openChildModal()"><div class="icon">＋</div>إضافة طفل</button><button class="action-card" onclick="showScreen('kyc')"><div class="icon">🛡️</div>KYC</button><button class="action-card" onclick="showScreen('reports')"><div class="icon">▥</div>التقارير</button></div><h2 class="section-title">آخر المعاملات</h2><div id="txList"></div></section>
@@ -26,8 +55,13 @@
 </div>
 <div class="modal" id="childModal"><div class="sheet"><h2>إضافة طفل جديد</h2><input id="childName" class="field" placeholder="اسم الطفل"><div class="row"><input id="childAge" class="field" type="number" placeholder="العمر"><select id="childPlan" class="field"><option value="جامعة">خطة جامعة</option><option value="زواج">خطة زواج</option><option value="مشروع">خطة مشروع</option></select></div><input id="childGoal" class="field" type="number" placeholder="هدف الادخار IQD مثال 30000000"><input id="childDoc" class="field" placeholder="رقم المستمسك / شهادة الميلاد"><div class="row"><button class="btn ghost" onclick="closeModals()">إلغاء</button><button class="btn gold" onclick="addChild()">حفظ الطفل</button></div></div></div>
 <div class="modal" id="depositModal"><div class="sheet"><h2>إيداع تجريبي</h2><select id="depositChild" class="field"></select><input id="depositAmount" class="field" type="number" placeholder="المبلغ IQD"><div class="row"><button class="btn ghost" onclick="closeModals()">إلغاء</button><button class="btn gold" onclick="deposit()">إيداع</button></div></div></div>
-<div class="drawer" id="drawer" onclick="toggleDrawer(false)"><div class="drawer-panel" onclick="event.stopPropagation()"><img class="logo" src="logo.png"><h2 style="color:var(--gold);margin:14px 0">Qasati</h2><div class="menu-item" onclick="showScreen('kyc');toggleDrawer(false)">الأمان والتحقق KYC</div><div class="menu-item" onclick="showScreen('payments');toggleDrawer(false)">طرق الدفع</div><div class="menu-item" onclick="toast('الإشعارات مفعلة')">الإشعارات</div><div class="menu-item" onclick="toast('الدعم قريباً')">الدعم</div></div></div>
+<div class="drawer" id="drawer" onclick="toggleDrawer(false)"><div class="drawer-panel" onclick="event.stopPropagation()"><img class="logo" src="logo.png"><h2 style="color:var(--gold);margin:14px 0">Qasati</h2><div class="menu-item" onclick="showScreen('kyc');toggleDrawer(false)">الأمان والتحقق KYC</div><div class="menu-item" onclick="showScreen('payments');toggleDrawer(false)">طرق الدفع</div><div class="menu-item" onclick="toast('الإشعارات مفعلة')">الإشعارات</div><div class="menu-item" onclick="toast('الدعم قريباً')">الدعم</div><div class="menu-item" onclick="signOutQasati()">تسجيل الخروج</div></div></div>
 <div class="toast" id="toast"></div>
+<script src="firebase-config.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-storage-compat.js"></script>
 <script>
 const fmt=n=>Number(n||0).toLocaleString('en-US')+' IQD';
 let state=JSON.parse(localStorage.getItem('qasati_state_v3')||'null')||{children:[{name:'علي',age:8,plan:'جامعة',goal:30000000,saved:2352000,doc:'تم'},{name:'فاطمة',age:6,plan:'زواج',goal:24000000,saved:1881600,doc:'تم'},{name:'رعد',age:0,plan:'زواج',goal:18000000,saved:0,doc:'قيد'}],tx:[{t:'دفعة شهرية — علي',d:'1 مايو 2026',a:65250},{t:'دفعة شهرية — فاطمة',d:'1 مايو 2026',a:65250}]};
@@ -40,5 +74,69 @@ function deposit(){let i=Number(depositChild.value), a=Number(depositAmount.valu
 function childDetails(i){let c=state.children[i], months=Math.max(1,(18-c.age)*12), monthly=Math.ceil((c.goal-c.saved)/months); toast(`${c.name}: القسط المقترح ${fmt(monthly)} شهرياً`)}
 function toggleDrawer(v){drawer.classList.toggle('show',v===undefined?!drawer.classList.contains('show'):v)}
 function toast(msg){let t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2300)}
-render();
+
+// ─────────────────────────────────────────────
+// Firebase Ready Layer: Phone OTP + Firestore + Storage hooks
+// ─────────────────────────────────────────────
+let firebaseReady=false, auth=null, db=null, storage=null, confirmationResult=null, currentUser=null;
+function hasFirebaseConfig(){return window.QASATI_FIREBASE_CONFIG && window.QASATI_FIREBASE_CONFIG.apiKey && !String(window.QASATI_FIREBASE_CONFIG.apiKey).includes('PUT_')}
+function setAuthStatus(msg){let el=document.getElementById('firebaseStatus'); if(el) el.textContent=msg}
+function initFirebase(){
+  try{
+    if(hasFirebaseConfig() && window.firebase){
+      if(!firebase.apps.length) firebase.initializeApp(window.QASATI_FIREBASE_CONFIG);
+      auth=firebase.auth(); db=firebase.firestore(); storage=firebase.storage(); firebaseReady=true;
+      setAuthStatus('Firebase متصل — OTP حقيقي جاهز');
+      auth.onAuthStateChanged(async user=>{ if(user){currentUser=user; await loadCloudState(); await ensureProfileStep();} else {showAuth();} });
+    } else {
+      setAuthStatus('وضع التجربة مفعل — رمز OTP التجريبي هو 123456');
+      if(localStorage.getItem('qasati_demo_auth')==='1') unlockApp(); else showAuth();
+    }
+  }catch(e){ console.error(e); setAuthStatus('تعذر تشغيل Firebase — يعمل وضع التجربة'); if(localStorage.getItem('qasati_demo_auth')==='1') unlockApp(); else showAuth(); }
+}
+function showAuth(){document.getElementById('authScreen').style.display='flex';document.getElementById('mainApp').classList.add('locked')}
+function unlockApp(){document.getElementById('authScreen').style.display='none';document.getElementById('mainApp').classList.remove('locked');render()}
+function showAuthStep(id){document.querySelectorAll('.auth-step').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active')}
+function backToPhone(){showAuthStep('phoneStep')}
+async function sendOtp(){
+  const phone=document.getElementById('authPhone').value.trim();
+  if(!phone.startsWith('+')) return setAuthStatus('اكتب الرقم بصيغة دولية مثل +9647XXXXXXXXX');
+  localStorage.setItem('qasati_last_phone',phone);
+  if(firebaseReady){
+    try{
+      if(!window.recaptchaVerifier){ window.recaptchaVerifier = new firebase.auth.RecaptchaVerifier('recaptcha-container', {size:'invisible'}); }
+      confirmationResult = await auth.signInWithPhoneNumber(phone, window.recaptchaVerifier);
+      setAuthStatus('تم إرسال رمز OTP الحقيقي إلى الهاتف'); showAuthStep('otpStep');
+    }catch(e){ console.error(e); setAuthStatus('فشل إرسال OTP. تأكد من تفعيل Phone Auth وإعدادات Firebase.'); }
+  } else { setAuthStatus('تم إرسال رمز تجريبي: 123456'); showAuthStep('otpStep'); }
+}
+async function verifyOtp(){
+  const code=document.getElementById('authOtp').value.trim();
+  if(firebaseReady){
+    try{ await confirmationResult.confirm(code); setAuthStatus('تم تسجيل الدخول بنجاح'); }
+    catch(e){ console.error(e); setAuthStatus('رمز OTP غير صحيح أو منتهي'); }
+  } else {
+    if(code==='123456'){ localStorage.setItem('qasati_demo_auth','1'); await ensureProfileStep(); } else setAuthStatus('رمز التجربة هو 123456');
+  }
+}
+async function ensureProfileStep(){
+  let profile=JSON.parse(localStorage.getItem('qasati_parent_profile')||'null');
+  if(firebaseReady && currentUser){
+    const snap=await db.collection('users').doc(currentUser.uid).get();
+    profile=snap.exists ? snap.data() : null;
+  }
+  if(profile && profile.name){ parentName.textContent=profile.name; unlockApp(); }
+  else showAuthStep('profileStep');
+}
+async function saveParentProfile(){
+  const profile={name:profileNameInput.value.trim()||'ولي الأمر', city:profileCityInput.value.trim(), email:profileEmailInput.value.trim(), phone:localStorage.getItem('qasati_last_phone')||'', updatedAt:new Date().toISOString()};
+  localStorage.setItem('qasati_parent_profile',JSON.stringify(profile)); parentName.textContent=profile.name;
+  if(firebaseReady && currentUser){ await db.collection('users').doc(currentUser.uid).set(profile,{merge:true}); await saveCloudState(); }
+  unlockApp(); toast('تم حفظ حساب ولي الأمر');
+}
+async function saveCloudState(){ if(firebaseReady && currentUser) await db.collection('users').doc(currentUser.uid).collection('app').doc('state').set(state,{merge:true}); }
+async function loadCloudState(){ if(firebaseReady && currentUser){ const snap=await db.collection('users').doc(currentUser.uid).collection('app').doc('state').get(); if(snap.exists){ state=snap.data(); localStorage.setItem('qasati_state_v3',JSON.stringify(state)); } } }
+const originalSave=save; save=function(){ localStorage.setItem('qasati_state_v3',JSON.stringify(state)); render(); saveCloudState().catch(console.error); }
+async function signOutQasati(){ if(firebaseReady && auth) await auth.signOut(); localStorage.removeItem('qasati_demo_auth'); toggleDrawer(false); showAuth(); }
+render(); initFirebase();
 </script></body></html>
